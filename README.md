@@ -1,4 +1,5 @@
 **WinServices 2.1.4.0**  
+Enhaced Windows service manager  
 http://www.dominetrix.org/winservices.htm
 
 * Spanish-language resources have been replaced with English-language ones.  
